@@ -38,6 +38,7 @@ void ExploreLoops()
 }  */
     
     // The sum of integers 1 - 20 that are divisible by 3
+    simpleArray[];
     for (int count = 0; count != 20 && count < 20; count++)
     {
         int spitOut;
