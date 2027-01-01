@@ -38,18 +38,22 @@ void ExploreLoops()
 }  */
     
     // The sum of integers 1 - 20 that are divisible by 3
-    simpleArray[];
+    int track = 0;
+
     for (int count = 0; count != 20 && count < 20; count++)
     {
         int spitOut;
+        
         spitOut = count % 3;
 
         if(spitOut == 0 && count > 0)
         {
             Console.WriteLine ($"Between 1 and 20 {count} is divisible by 3");
+            track = count + track;
         }
     }
     
+    Console.WriteLine($"The sum of the integers divisible by 3 between 1 and 20 is {track}");
 }
 
 void ExploreIf()
